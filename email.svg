@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 700.01 640.21">
+  <defs>
+    <style>
+      .cls-1 {
+        filter: url(#drop-shadow-1);
+      }
+
+      .cls-2 {
+        fill: url(#radial-gradient);
+        mix-blend-mode: multiply;
+        opacity: .2;
+      }
+
+      .cls-3 {
+        fill: url(#linear-gradient-4);
+      }
+
+      .cls-4 {
+        fill: url(#linear-gradient-3);
+      }
+
+      .cls-5 {
+        fill: url(#linear-gradient);
+      }
+
+      .cls-6 {
+        isolation: isolate;
+      }
+
+      .cls-7 {
+        fill: url(#linear-gradient-2);
+        opacity: .5;
+      }
+    </style>
+    <radialGradient id="radial-gradient" cx="-513.75" cy="595.77" fx="-513.75" fy="595.77" r="123.24" gradientTransform="translate(-1091.81 526.87) rotate(-180) scale(2.81 -.16)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#000100"/>
+      <stop offset="1" stop-color="#000100" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient" x1="349.45" y1="619.15" x2="349.45" y2="3.95" gradientTransform="translate(699.46 0) rotate(-180) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ccc"/>
+      <stop offset=".07" stop-color="#d4d4d4"/>
+      <stop offset=".23" stop-color="#e5e5e5"/>
+      <stop offset=".42" stop-color="#eee"/>
+      <stop offset=".66" stop-color="#f2f2f2"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="349.89" y1="218.26" x2="349.89" y2="26.81" gradientTransform="translate(699.46 0) rotate(-180) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".4" stop-color="#f9f9f9"/>
+      <stop offset=".93" stop-color="#e8e8e8"/>
+      <stop offset="1" stop-color="#e6e6e6"/>
+    </linearGradient>
+    <filter id="drop-shadow-1" x="45.01" y="208.98" width="609.6" height="411.36" filterUnits="userSpaceOnUse">
+      <feOffset dx="0" dy="-3.05"/>
+      <feGaussianBlur result="blur" stdDeviation="1.22"/>
+      <feFlood flood-color="#000" flood-opacity=".1"/>
+      <feComposite in2="blur" operator="in"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+    <linearGradient id="linear-gradient-3" x1="49.1" y1="417.58" x2="650.68" y2="417.58" gradientTransform="translate(699.46 0) rotate(-180) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ccc"/>
+      <stop offset=".03" stop-color="#d9d9d9"/>
+      <stop offset=".08" stop-color="#eaeaea"/>
+      <stop offset=".15" stop-color="#f6f6f6"/>
+      <stop offset=".24" stop-color="#fdfdfd"/>
+      <stop offset=".5" stop-color="#fff"/>
+      <stop offset=".76" stop-color="#fdfdfd"/>
+      <stop offset=".85" stop-color="#f6f6f6"/>
+      <stop offset=".92" stop-color="#eaeaea"/>
+      <stop offset=".97" stop-color="#d9d9d9"/>
+      <stop offset="1" stop-color="#ccc"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-4" x1="349.89" y1="620.05" x2="349.89" y2="404.33" gradientTransform="translate(699.46 0) rotate(-180) scale(1 -1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ccc"/>
+      <stop offset=".18" stop-color="#ddd"/>
+      <stop offset=".44" stop-color="#f0f0f0"/>
+      <stop offset=".71" stop-color="#fbfbfb"/>
+      <stop offset="1" stop-color="#fff"/>
+    </linearGradient>
+  </defs>
+  <g class="cls-6">
+    <g id="Objects">
+      <g>
+        <path class="cls-2" d="M0,621.52c0,10.32,156.7,18.69,350.01,18.69s350-8.37,350-18.69-156.7-18.7-350-18.7S0,611.19,0,621.52Z"/>
+        <g>
+          <path class="cls-5" d="M56.63,201.01L329.09,8.79c11.31-11.72,29.65-11.72,40.96,0l272.46,192.22c4.12,4.27,6.74,9.51,7.85,15.01h.88v403.13H48.77V216.02c1.12-5.5,3.73-10.74,7.85-15.01Z"/>
+          <path class="cls-7" d="M89.68,216.02c.97-4.75,3.22-9.28,6.78-12.97L331.87,36.97c9.77-10.13,25.62-10.13,35.39,0l235.41,166.08c3.56,3.69,5.82,8.22,6.78,12.97H89.68Z"/>
+          <g class="cls-1">
+            <polygon class="cls-4" points="48.77 216.02 349.57 422.91 650.36 216.02 650.36 619.15 48.77 619.15 48.77 216.02"/>
+            <path class="cls-3" d="M48.77,619.15c1.12-5.5,3.73-10.74,7.85-15.01l272.46-192.22c11.31-11.72,29.65-11.72,40.96,0l272.46,192.22c4.12,4.27,6.74,9.51,7.85,15.01H48.77Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
